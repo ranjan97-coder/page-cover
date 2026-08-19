@@ -1,0 +1,6 @@
+{
+  "name": "CoverCraft - Custom Phone Covers Studio",
+  "description": "HMW PVT LTD - Showcase of all phone models with demo mockups, interactive 3D case customizer, seamless shopping cart, authentication, saved design manager, and live order tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
